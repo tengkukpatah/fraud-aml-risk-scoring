@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+venv/
+
+# Local datasets and database files
+data/*
+!data/.gitkeep
+
+# Python cache and Jupyter checkpoints
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
