@@ -1,0 +1,7 @@
+rule_name,total_rows,failed_rows,fail_pct,status
+DQ-01: Completeness (Null Check),6362620,0,0.0,PASS
+DQ-02: Uniqueness (Primary Key),6362620,0,0.0,PASS
+DQ-03: Validity (Non-Positive Amount),6362620,16,0.0003,FLAGGED (INVESTIGATE)
+DQ-04: Validity (Negative Balances),6362620,0,0.0,PASS
+DQ-05: Originator Balance Conservation,6362620,5125552,80.5573,FLAGGED (INVESTIGATE)
+DQ-06: Destination Balance Conservation (Customer),6362620,2213429,34.788,FLAGGED (INVESTIGATE)
